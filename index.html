@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mâm Cơm Tết Hương Vị Quê</title>
+<meta name="description" content="Sổ tay món Tết ba miền, mâm cỗ soạn sẵn, lịch cúng và gian hàng nguyên liệu nấu Tết.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#dau">
+    <span class="seal">Tết</span>
+    <span><b id="tenTrang"></b><small id="khauHieu"></small></span>
+  </a>
+  <nav>
+    <a href="#mon">Món Tết</a>
+    <a href="#mam">Mâm cỗ</a>
+    <a href="#lich">Lịch cúng</a>
+    <a href="#hang">Gian hàng</a>
+  </nav>
+</header>
+
+<main id="dau">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">Tết Đinh Mùi 2027</p>
+      <h1>Mâm cơm Tết,<br>nấu như ở quê nhà</h1>
+      <p class="lead">Những món quen của ba miền, ghi lại gọn gàng để bạn chọn món, soạn mâm và đi chợ một lần là đủ.</p>
+      <form class="search" id="formTim">
+        <input id="oTim" type="search" placeholder="Tìm món: thịt kho, giò, dưa hành…" aria-label="Tìm món">
+        <button>Tìm</button>
+      </form>
+      <div class="host">
+        <img src="assets/chu-bep.webp" alt="" width="52" height="52">
+        <span><b id="tenChuBep"></b><small>cùng bạn vào bếp Tết này</small></span>
+      </div>
+    </div>
+    <aside class="count">
+      <div class="lantern" aria-hidden="true"></div>
+      <p class="count-num" id="soNgay">–</p>
+      <p class="count-lbl" id="nhanNgay">ngày nữa là Tết</p>
+      <p class="count-sub">Mùng 1 Tết: thứ Bảy, 6/2/2027</p>
+      <a class="btn gold" href="#mam">Chọn mâm cỗ</a>
+    </aside>
+  </section>
+
+  <section id="mon">
+    <div class="sec-head"><h2>Món Tết ba miền</h2><p id="demMon"></p></div>
+    <div class="chips" id="chips"></div>
+    <div class="grid" id="luoiMon"></div>
+    <p class="empty" id="khongCoMon" hidden>Chưa có món nào khớp. Thử từ khoá khác nhé.</p>
+  </section>
+
+  <section id="mam" class="band">
+    <div class="sec-head"><h2>Mâm cỗ soạn sẵn</h2><p>Bấm vào mâm để xem danh sách món và nguyên liệu cần mua</p></div>
+    <div class="mam-list" id="dsMam"></div>
+  </section>
+
+  <section id="lich">
+    <div class="sec-head"><h2>Ngày cúng quanh Tết</h2><p>Tính theo âm lịch Việt Nam</p></div>
+    <ol class="lich" id="dsLich"></ol>
+  </section>
+
+  <section id="hang" class="band">
+    <div class="sec-head"><h2>Gian hàng nấu Tết</h2><p>Nguyên liệu, gia vị, đồ gói bánh được đánh giá từ 4 sao trên Shopee</p></div>
+    <div class="chips" id="chipsHang"></div>
+    <div class="shop" id="dsHang"></div>
+    <button class="btn more" id="xemThem" hidden>Xem thêm sản phẩm</button>
+    <p class="empty" id="hangTrong" hidden>Gian hàng đang được cập nhật sản phẩm.</p>
+    <p class="note">Trang có dùng link tiếp thị liên kết: khi bạn mua qua link, chủ trang có thể nhận hoa hồng, giá bạn trả không đổi.</p>
+  </section>
+</main>
+
+<footer>
+  <p><b id="tenTrang2"></b> · Chúc nhà bạn một cái Tết đủ đầy.</p>
+  <a class="btn gold" id="nutZalo" hidden>Nhắn Zalo</a>
+</footer>
+
+<dialog id="hop"><button class="x" id="dongHop" aria-label="Đóng">×</button><div id="noiDungHop"></div></dialog>
+
+<script src="config.js"></script>
+<script src="data.js"></script>
+<script src="products.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
